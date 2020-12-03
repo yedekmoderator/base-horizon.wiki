@@ -1,0 +1,1 @@
+Sunucu'da olan olayların ve sunucu hakkında ki daha fazla bilgiler için açılan wiki'ye hoş geldiniz.
